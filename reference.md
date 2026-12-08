@@ -107,8 +107,7 @@ agent-kit-YYYYMMDD-HHMM/
 - 这是一份 agent kit 备份，给人和给另一个 agent。
 - 交给另一个 agent 的一句：「先读本目录的 RESTORE.md。扫描你自己的 skills 列表，对照 manifest.json 做就绪报告。我选择之前不要写入。」
 - 各类有什么，以及项目索引入口 `projects/INDEX.md`（若有）。
-- Notion 链接（若有）。写明 Markdown 才是还原底稿。
-- 未复制的敏感文件名。
+- 未复制的敏感文件名。写明把这个文件夹交给另一个 agent 即可还原，不依赖 Notion。
 
 ## RESTORE.md 要写入的步骤
 
